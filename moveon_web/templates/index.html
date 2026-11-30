@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MoveOn · Planejar viagem</title><link rel="stylesheet" href="{{ url_for('static',filename='app.css') }}"><script defer src="{{ url_for('static',filename='app.js') }}"></script></head>
+<body><header><div class="bar"><a class="brand" href="/"><i class="mark" aria-hidden="true">↗</i>MoveOn</a><span class="city">São Paulo <b>·</b> SP</span></div></header>
+<main><div class="heading"><p class="overline"><span class="dot"></span> MOBILIDADE URBANA</p><h1>Planejar viagem<span>.</span></h1><p>Encontre uma linha de ônibus próxima da sua origem e do seu destino.</p></div>
+<div class="workspace"><section class="form-card"><h2>Sua viagem</h2><form id="planner">
+{% for key,label,letter in [('origem','Origem','A'),('destino','Destino','B')] %}
+<fieldset><legend><span class="pin {{ key }}">{{ letter }}</span>{{ label }}</legend><div class="pair">
+{% for dim,limit in [('latitude',90),('longitude',180)] %}
+<label>{{ dim|capitalize }}<input name="{{ key }}_{{ dim }}" type="number" min="-{{ limit }}" max="{{ limit }}" step="any" required placeholder="{{ '−23.0000' if dim=='latitude' else '−46.0000' }}"></label>{% endfor %}</div></fieldset>{% endfor %}
+<label class="radius">Raio de busca <select name="raio"><option value="250">250 metros</option><option value="500" selected>500 metros</option><option value="1000">1.000 metros</option></select></label>
+<button class="primary">Buscar linha candidata <span aria-hidden="true">→</span></button>
+<button type="button" id="example" class="quiet">Usar coordenadas de exemplo</button></form>
+<p id="status" role="status"></p></section>
+<section class="map-card"><div class="map-title"><div><p class="overline">MAPA INTERATIVO</p><h2 id="mapTitle">Cobertura da base</h2></div><span class="count">{{ total }} paradas</span></div>
+<iframe id="map" src="/mapa/cobertura" title="Mapa interativo das paradas" sandbox="allow-scripts allow-same-origin"></iframe>
+<div class="map-foot"><span class="dot"></span><span id="mapLegend">Paradas cadastradas na base do projeto</span></div></section></div>
+<section id="result" hidden aria-labelledby="line"><p class="overline">LINHA CANDIDATA</p><h2 id="line"></h2><div class="stops"><div><small>Embarque</small><strong id="board"></strong><span id="walkA"></span></div><div><small>Desembarque</small><strong id="leave"></strong><span id="walkB"></span></div></div>
+<p>Sequência real das paradas ainda não confirmada. Distâncias aproximadas em linha reta.</p>
+<div class="forecast"><div><h3>Previsão no embarque</h3><p id="arrival" role="status"></p></div><button id="refresh" class="secondary">Atualizar</button></div></section>
+<footer><span>MoveOn <b>/</b> Projeto acadêmico</span><span>Dados de transporte · SPTrans</span></footer></main></body></html>
