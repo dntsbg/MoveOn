@@ -1,0 +1,404 @@
+[
+    {
+        "codigo_linha": 2506,
+        "numero": "8000",
+        "sentido": 1,
+        "circular": false,
+        "tipo": 1,
+        "terminal_inicio": "PÇA. RAMOS DE AZEVEDO",
+        "terminal_fim": "TERM. LAPA",
+        "informacoes": null,
+        "paradas": [
+            {
+                "codigo_parada": 7014417,
+                "nome": "ANGELICA B/C",
+                "endereco": "AV   ANGELICA",
+                "latitude": -23.534564,
+                "longitude": -46.654302
+            },
+            {
+                "codigo_parada": 60016784,
+                "nome": "PARADA PALMEIRAS B/C",
+                "endereco": "R PADRE ANTONIO TOMAS/ AV POMPEIA",
+                "latitude": -23.525799,
+                "longitude": -46.679251
+            },
+            {
+                "codigo_parada": 60016786,
+                "nome": "ANTARTICA B/C",
+                "endereco": "PC SOUSA ARANHA/ VDTO ANTARTICA",
+                "latitude": -23.526523,
+                "longitude": -46.673588
+            },
+            {
+                "codigo_parada": 60016788,
+                "nome": "BABY BARIONY B/C",
+                "endereco": "R DONA GERMAINE BUCHARD/ R MINISTRO GODOI",
+                "latitude": -23.528131,
+                "longitude": -46.670652
+            },
+            {
+                "codigo_parada": 60016790,
+                "nome": "PQ. DA ÁGUA BRANCA B/C",
+                "endereco": "R MINISTRO GODOI/ R LINCOLN ALBUQUERQUE",
+                "latitude": -23.53021,
+                "longitude": -46.6669
+            },
+            {
+                "codigo_parada": 480014612,
+                "nome": "SCIPIAO B/C",
+                "endereco": "R SCIPIAO/ R AURELIA",
+                "latitude": -23.52494,
+                "longitude": -46.698995
+            },
+            {
+                "codigo_parada": 480014613,
+                "nome": "VESPASIANO B/C",
+                "endereco": "R VESPASIANO/ R CAIO GRACO",
+                "latitude": -23.524994,
+                "longitude": -46.695297
+            },
+            {
+                "codigo_parada": 480014614,
+                "nome": "CORNELIA",
+                "endereco": "R CLAUDIO/ R CRASSO",
+                "latitude": -23.525029,
+                "longitude": -46.690074
+            },
+            {
+                "codigo_parada": 480014961,
+                "nome": "CATAO B/C",
+                "endereco": "R FAUSTOLO/ R ROMA",
+                "latitude": -23.523407,
+                "longitude": -46.700541
+            },
+            {
+                "codigo_parada": 610014603,
+                "nome": "SESC POMPEIA B/C",
+                "endereco": "R TURIASSU/ R BARAO DO BANANAL",
+                "latitude": -23.52517,
+                "longitude": -46.683408
+            },
+            {
+                "codigo_parada": 670010530,
+                "nome": "VITORIA B/C",
+                "endereco": "R VITORIA/ AL BARAO DE CAMPINAS",
+                "latitude": -23.540545,
+                "longitude": -46.643624
+            },
+            {
+                "codigo_parada": 700006086,
+                "nome": "ROSA E SILVA C/B",
+                "endereco": "R OLIMPIA DE ALMEIDA PRADO/ R LOPES DE OLIVEIRA",
+                "latitude": -23.532847,
+                "longitude": -46.657404
+            },
+            {
+                "codigo_parada": 700016623,
+                "nome": "ANA CINTRA B/C",
+                "endereco": "R DOUTOR FREDERICO STEIDEL/ AV DUQUE DE CAXIAS",
+                "latitude": -23.538708,
+                "longitude": -46.646888
+            },
+            {
+                "codigo_parada": 700016866,
+                "nome": "NOTHMANN C/B",
+                "endereco": "R GENERAL JULIO MARCONDES SALGADO/ AL NOTHMANN",
+                "latitude": -23.536318,
+                "longitude": -46.651201
+            }
+        ]
+    },
+    {
+        "codigo_linha": 35274,
+        "numero": "8000",
+        "sentido": 2,
+        "circular": false,
+        "tipo": 1,
+        "terminal_inicio": "PÇA. RAMOS DE AZEVEDO",
+        "terminal_fim": "TERM. LAPA",
+        "informacoes": null,
+        "paradas": [
+            {
+                "codigo_parada": 614432,
+                "nome": "BABY BARIONY C/B",
+                "endereco": "R   PEDRO MACHADO",
+                "latitude": -23.527606,
+                "longitude": -46.671514
+            },
+            {
+                "codigo_parada": 7014416,
+                "nome": "ANGELICA C/B",
+                "endereco": "R DR.  ALBUQUERQUE LINS",
+                "latitude": -23.534377,
+                "longitude": -46.654322
+            },
+            {
+                "codigo_parada": 60014604,
+                "nome": "SESC POMPEIA C/B",
+                "endereco": "VDTO POMPEIA/ R JOAQUIM FERREIRA",
+                "latitude": -23.525262,
+                "longitude": -46.682254
+            },
+            {
+                "codigo_parada": 60016783,
+                "nome": "PARADA PALMEIRAS C/B",
+                "endereco": "R PADRE ANTONIO TOMAS/ AV POMPEIA",
+                "latitude": -23.525653,
+                "longitude": -46.679493
+            },
+            {
+                "codigo_parada": 60016785,
+                "nome": "ANTARTICA C/B",
+                "endereco": "R ENGENHEIRO STEVENSON/ PC SOUSA ARANHA",
+                "latitude": -23.52622,
+                "longitude": -46.674187
+            },
+            {
+                "codigo_parada": 60016789,
+                "nome": "PQ. DA ÁGUA BRANCA C/B",
+                "endereco": "R DONA GERMAINE BUCHARD/ R MINISTRO GODOI",
+                "latitude": -23.529636,
+                "longitude": -46.667777
+            },
+            {
+                "codigo_parada": 480014608,
+                "nome": "TIBERIO C/B",
+                "endereco": "R TIBERIO/ R MENFIS",
+                "latitude": -23.522875,
+                "longitude": -46.688219
+            },
+            {
+                "codigo_parada": 480014609,
+                "nome": "DUILIO C/B",
+                "endereco": "R DUILIO/ R CLAUDIO",
+                "latitude": -23.522627,
+                "longitude": -46.692121
+            },
+            {
+                "codigo_parada": 480014610,
+                "nome": "TENDAL DA LAPA C/B",
+                "endereco": "R ESPARTACO/ R MORAIS E SILVA",
+                "latitude": -23.522339,
+                "longitude": -46.696246
+            },
+            {
+                "codigo_parada": 700006085,
+                "nome": "ROSA E SILVA C/B",
+                "endereco": "R OLIMPIA DE ALMEIDA PRADO/ R LOPES DE OLIVEIRA",
+                "latitude": -23.532629,
+                "longitude": -46.657465
+            },
+            {
+                "codigo_parada": 700016624,
+                "nome": "ANA CINTRA C/B",
+                "endereco": "R ANA CINTRA",
+                "latitude": -23.538357,
+                "longitude": -46.64733
+            },
+            {
+                "codigo_parada": 700016792,
+                "nome": "PACAEMBU C/B",
+                "endereco": "AV PACAEMBU/ R TUPI",
+                "latitude": -23.531864,
+                "longitude": -46.660859
+            },
+            {
+                "codigo_parada": 700016865,
+                "nome": "NOTHMANN C/B",
+                "endereco": "R GENERAL JULIO MARCONDES SALGADO/ AL NOTHMANN",
+                "latitude": -23.536498,
+                "longitude": -46.650579
+            }
+        ]
+    },
+    {
+        "codigo_linha": 1273,
+        "numero": "8000",
+        "sentido": 1,
+        "circular": false,
+        "tipo": 10,
+        "terminal_inicio": "PÇA. RAMOS DE AZEVEDO",
+        "terminal_fim": "TERM. LAPA",
+        "informacoes": null,
+        "paradas": []
+    },
+    {
+        "codigo_linha": 34041,
+        "numero": "8000",
+        "sentido": 2,
+        "circular": false,
+        "tipo": 10,
+        "terminal_inicio": "PÇA. RAMOS DE AZEVEDO",
+        "terminal_fim": "TERM. LAPA",
+        "informacoes": null,
+        "paradas": []
+    },
+    {
+        "codigo_linha": 2510,
+        "numero": "875C",
+        "sentido": 1,
+        "circular": false,
+        "tipo": 1,
+        "terminal_inicio": "METRÔ STA. CRUZ",
+        "terminal_fim": "TERM. LAPA",
+        "informacoes": null,
+        "paradas": [
+            {
+                "codigo_parada": 920015203,
+                "nome": "JOSE DE MAGALHAES B/C",
+                "endereco": "R JOSE DE MAGALHAES/ AV RUBEM BERTA",
+                "latitude": -23.596571,
+                "longitude": -46.649327
+            },
+            {
+                "codigo_parada": 920015204,
+                "nome": "DOS OTONIS B/C",
+                "endereco": "R DOS OTONIS/ R LEANDRO DUPRE",
+                "latitude": -23.596896,
+                "longitude": -46.645499
+            },
+            {
+                "codigo_parada": 920015205,
+                "nome": "MARSELHESA B/C",
+                "endereco": "R BOTUCATU/ R MARSELHESA",
+                "latitude": -23.597185,
+                "longitude": -46.641936
+            },
+            {
+                "codigo_parada": 920015225,
+                "nome": "MACHADO BITTENCOURT B/C",
+                "endereco": "R MACHADO BITTENCOURT/ R LEONARDO NUNES",
+                "latitude": -23.598528,
+                "longitude": -46.638574
+            }
+        ]
+    },
+    {
+        "codigo_linha": 35278,
+        "numero": "875C",
+        "sentido": 2,
+        "circular": false,
+        "tipo": 1,
+        "terminal_inicio": "METRÔ STA. CRUZ",
+        "terminal_fim": "TERM. LAPA",
+        "informacoes": null,
+        "paradas": [
+            {
+                "codigo_parada": 530015327,
+                "nome": "PARADA J.K.  B/C (ACESSO AO ITAIM)",
+                "endereco": "LATERAL TUNEL TAKEHARU AKAGAWA B/C",
+                "latitude": -23.585198,
+                "longitude": -46.670511
+            },
+            {
+                "codigo_parada": 920015208,
+                "nome": "DOS OTONIS C/B",
+                "endereco": "R DOS OTONIS/ R VARPA",
+                "latitude": -23.598167,
+                "longitude": -46.645035
+            },
+            {
+                "codigo_parada": 920015219,
+                "nome": "DR. BACELAR C/B",
+                "endereco": "R DOUTOR BACELAR/ R LEANDRO DUPRE",
+                "latitude": -23.597916,
+                "longitude": -46.647395
+            },
+            {
+                "codigo_parada": 920015221,
+                "nome": "BOTUCATU C/B",
+                "endereco": "R MARSELHESA/ R BOTUCATU",
+                "latitude": -23.598431,
+                "longitude": -46.641698
+            }
+        ]
+    },
+    {
+        "codigo_linha": 478,
+        "numero": "875C",
+        "sentido": 1,
+        "circular": false,
+        "tipo": 10,
+        "terminal_inicio": "METRÔ STA. CRUZ",
+        "terminal_fim": "TERM. LAPA",
+        "informacoes": null,
+        "paradas": [
+            {
+                "codigo_parada": 920015203,
+                "nome": "JOSE DE MAGALHAES B/C",
+                "endereco": "R JOSE DE MAGALHAES/ AV RUBEM BERTA",
+                "latitude": -23.596571,
+                "longitude": -46.649327
+            },
+            {
+                "codigo_parada": 920015204,
+                "nome": "DOS OTONIS B/C",
+                "endereco": "R DOS OTONIS/ R LEANDRO DUPRE",
+                "latitude": -23.596896,
+                "longitude": -46.645499
+            },
+            {
+                "codigo_parada": 920015205,
+                "nome": "MARSELHESA B/C",
+                "endereco": "R BOTUCATU/ R MARSELHESA",
+                "latitude": -23.597185,
+                "longitude": -46.641936
+            },
+            {
+                "codigo_parada": 920015225,
+                "nome": "MACHADO BITTENCOURT B/C",
+                "endereco": "R MACHADO BITTENCOURT/ R LEONARDO NUNES",
+                "latitude": -23.598528,
+                "longitude": -46.638574
+            }
+        ]
+    },
+    {
+        "codigo_linha": 33246,
+        "numero": "875C",
+        "sentido": 2,
+        "circular": false,
+        "tipo": 10,
+        "terminal_inicio": "METRÔ STA. CRUZ",
+        "terminal_fim": "TERM. LAPA",
+        "informacoes": null,
+        "paradas": [
+            {
+                "codigo_parada": 5306702,
+                "nome": "Parada Afonso Braz - B/C 1",
+                "endereco": "Rua Brás Cardoso / Baltazar da Veiga",
+                "latitude": -23.593063,
+                "longitude": -46.672801
+            },
+            {
+                "codigo_parada": 530015327,
+                "nome": "PARADA J.K.  B/C (ACESSO AO ITAIM)",
+                "endereco": "LATERAL TUNEL TAKEHARU AKAGAWA B/C",
+                "latitude": -23.585198,
+                "longitude": -46.670511
+            },
+            {
+                "codigo_parada": 920015208,
+                "nome": "DOS OTONIS C/B",
+                "endereco": "R DOS OTONIS/ R VARPA",
+                "latitude": -23.598167,
+                "longitude": -46.645035
+            },
+            {
+                "codigo_parada": 920015219,
+                "nome": "DR. BACELAR C/B",
+                "endereco": "R DOUTOR BACELAR/ R LEANDRO DUPRE",
+                "latitude": -23.597916,
+                "longitude": -46.647395
+            },
+            {
+                "codigo_parada": 920015221,
+                "nome": "BOTUCATU C/B",
+                "endereco": "R MARSELHESA/ R BOTUCATU",
+                "latitude": -23.598431,
+                "longitude": -46.641698
+            }
+        ]
+    }
+]
